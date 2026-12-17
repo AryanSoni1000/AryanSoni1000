@@ -18,13 +18,56 @@
 
 ---
 
-### 🚀 About Me
 
-- 🎓 Undergraduate at **IIT Roorkee**
-- 🤖 Interested in Machine Learning, Deep Learning and Generative AI.
-- 🧠 Exploring Agentic AI, Multi-Agent Systems and RAG architectures.
-- 💻 Passionate about building practical, scalable AI-powered applications.
-- 🏆 Recipient of the IITR Heritage Foundation Excellence Award 2025.
+### 🫡 A Little About Me
+
+I'm an undergraduate at **IIT Roorkee**, passionate about building intelligent systems and exploring the intersection of Artificial Intelligence, Machine Learning and Software Engineering.
+
+I enjoy going beyond tutorials — understanding how things work, experimenting with new ideas, and turning what I learn into practical applications.
+
+```python
+class AryanSoni:
+    def __init__(self):
+        self.name = "Aryan Soni"
+        self.education = "IIT Roorkee"
+
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Deep Learning",
+            "Generative AI",
+            "Agentic AI",
+            "Problem Solving"
+        ]
+
+        self.currently_exploring = [
+            "Agentic AI & Multi-Agent Systems",
+            "LLMs and RAG",
+            "FastAPI",
+            "AI Application Development"
+        ]
+
+        self.tools = [
+            "Python",
+            "PyTorch",
+            "LangGraph",
+            "HuggingFace",
+            "Scikit-learn"
+        ]
+
+    def motto(self):
+        return "Learn deeply. Build boldly. Keep evolving."
+
+
+me = AryanSoni()
+print(me.motto())
+```
+
+- 🤖 Exploring **Machine Learning, Deep Learning & Agentic AI**.
+- 🚀 Building AI-powered applications and solving real-world problems.
+- 🧩 Enjoy solving challenging DSA and programming problems.
+- 🏆 IIT Roorkee Heritage Foundation Excellence Award 2025.
+
 
 ### 🛠️ Tech Stack
 
