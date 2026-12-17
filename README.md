@@ -1,6 +1,9 @@
 
 <h1 align="center">Hey, I'm Aryan Soni 👋</h1>
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=AI%2FML+Developer+%40+IIT+Roorkee;-+Exploring+Generative+AI+%26+Agentic+Systems)](https://git.io/typing-svg)
+
+
 <h3 align="center">AI/ML Developer | IIT Roorkee</h3>
 
 <p align="center">
@@ -18,6 +21,9 @@
 
 ---
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,fastapi,pytorch,git,github,vscode" />
+</p>
 
 ### 🫡 A Little About Me
 
