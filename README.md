@@ -1,16 +1,96 @@
-## Hi there 👋
 
-<!--
-**AryanSoni1000/AryanSoni1000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hey, I'm Aryan Soni 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">AI/ML Developer | IIT Roorkee</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Building intelligent systems with Machine Learning, Deep Learning and Generative AI.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/aryan-soni-300133346/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/AryanSoni1000">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+### 🚀 About Me
+
+- 🎓 Undergraduate at **IIT Roorkee**
+- 🤖 Interested in Machine Learning, Deep Learning and Generative AI.
+- 🧠 Exploring Agentic AI, Multi-Agent Systems and RAG architectures.
+- 💻 Passionate about building practical, scalable AI-powered applications.
+- 🏆 Recipient of the IITR Heritage Foundation Excellence Award 2025.
+
+### 🛠️ Tech Stack
+
+**Languages**
+<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Machine Learning & Data Science**
+<br/>
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+
+**Generative AI & Backend**
+<br/>
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+---
+
+### 🔥 Featured Projects
+
+**1. Multi-Agent Event Intelligence Platform**
+<br/>
+*Client: Pinch | GC Tech 2026*
+
+- Engineered a 9-stage multi-agent pipeline using LangGraph and FastAPI.
+- Implemented a self-correcting Critic loop to validate and refine LLM outputs.
+- Built a lightweight RAG pipeline using HuggingFace embeddings and NumPy cosine similarity, reducing deployment footprint from 5.9 GB to under 800 MB.
+- Implemented multi-tier Llama-3 model routing, reducing inference token consumption by approximately 75%.
+
+**2. Automated EV Tariff Optimization System**
+<br/>
+*Machine Learning | Optimization | Agentic AI*
+
+- Developed a dynamic pricing engine using SciPy, achieving 18.7% simulated revenue improvement.
+- Built Gradient Boosting models for EV station utilization prediction, achieving R² = 0.97.
+- Engineered a 5-stage agentic pipeline integrating prediction, optimization and simulation through FastAPI.
+- Simulated price-elasticity scenarios to recommend revenue-efficient tariffs.
+
+**3. Distorted Visual Sequence Pattern Recognition**
+<br/>
+*Corporate Interactions Group | IIT Roorkee*
+
+- Built a CRNN with attention mechanisms to extract features from 10,000+ distorted grayscale images.
+- Implemented BiLSTM-based sequence modelling and data augmentation.
+- Achieved 94.8% recognition accuracy on overlapping characters.
+- Reduced Character Error Rate by 34% using Levenshtein distance-based decoding.
+
+**4. AutoJudge – Programming Problem Difficulty Prediction**
+<br/>
+*ACM IIT Roorkee*
+
+- Developed an NLP pipeline using TF-IDF (5,000 features) and handcrafted text features.
+- Trained Logistic Regression and Random Forest models.
+- Achieved MAE of 1.69 and RMSE of 2.03.
+- Built a Streamlit application for real-time difficulty classification and score prediction.
+
+---
+
+
+<p align="center">
+  <i>Always learning, building and experimenting with AI. 🚀</i>
+</p>
